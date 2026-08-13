@@ -1,0 +1,36 @@
+﻿title,file,category,source_url,status
+"01-avellaneda-stoikov.pdf",01-avellaneda-stoikov.pdf,market-making,https://arxiv.org/pdf/0708.1635,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"02-gueant-optimal-market-making.pdf",02-gueant-optimal-market-making.pdf,market-making,https://arxiv.org/pdf/1605.01862,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"03-gueant-lehalle-inventory-risk.pdf",03-gueant-lehalle-inventory-risk.pdf,market-making,https://arxiv.org/pdf/1105.3115,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"04-market-making-alpha.pdf",04-market-making-alpha.pdf,market-making,https://arxiv.org/pdf/1305.0415,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"05-law-viens-weakly-consistent-lob.pdf",05-law-viens-weakly-consistent-lob.pdf,market-making,https://arxiv.org/pdf/1903.07222,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"06-queue-reactive-model.pdf",06-queue-reactive-model.pdf,market-making,https://arxiv.org/pdf/1312.0563,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"07-trade-arrival-quote-imbalance.pdf",07-trade-arrival-quote-imbalance.pdf,market-making,https://arxiv.org/pdf/1001.4555,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"08-price-impact-order-book-events.pdf",08-price-impact-order-book-events.pdf,market-making,https://arxiv.org/pdf/1011.6402,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"09-queue-imbalance-price-predictor.pdf",09-queue-imbalance-price-predictor.pdf,market-making,https://arxiv.org/pdf/1512.03492,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"10-deeplob.pdf",10-deeplob.pdf,market-making,https://arxiv.org/pdf/1808.03668,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"11-lob-survey.pdf",11-lob-survey.pdf,market-making,https://arxiv.org/pdf/1012.0349,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"12-optimal-market-making-partial-information.pdf",12-optimal-market-making-partial-information.pdf,market-making,https://arxiv.org/pdf/1707.00600,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"01-gatev-pairs-trading.pdf",01-gatev-pairs-trading.pdf,arbitrage,https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID141615_code100522.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"02-avellaneda-lee-statistical-arbitrage.pdf",02-avellaneda-lee-statistical-arbitrage.pdf,arbitrage,https://www.math.nyu.edu/faculty/avellane/AvellanedaLeeStatArb071108.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"03-cyclic-arbitrage-dex.pdf",03-cyclic-arbitrage-dex.pdf,arbitrage,https://arxiv.org/pdf/2105.02784,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"04-jack-the-rippler-xrpl.pdf",04-jack-the-rippler-xrpl.pdf,arbitrage,https://arxiv.org/pdf/2106.16158,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"05-non-atomic-arbitrage-defi.pdf",05-non-atomic-arbitrage-defi.pdf,arbitrage,https://arxiv.org/pdf/2401.01622,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"06-cross-rollup-mev.pdf",06-cross-rollup-mev.pdf,arbitrage,https://arxiv.org/pdf/2406.02172,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"07-flash-boys-2.pdf",07-flash-boys-2.pdf,arbitrage,https://arxiv.org/pdf/1904.05234,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"08-defi-costs-arbitrage.pdf",08-defi-costs-arbitrage.pdf,arbitrage,https://arxiv.org/pdf/2106.03906,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"09-optimal-statistical-arbitrage.pdf",09-optimal-statistical-arbitrage.pdf,arbitrage,https://arxiv.org/pdf/0908.1159,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"10-optimal-mean-reversion.pdf",10-optimal-mean-reversion.pdf,arbitrage,https://arxiv.org/pdf/1204.0971,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"11-building-trust-settlement-latency.pdf",11-building-trust-settlement-latency.pdf,arbitrage,https://ssrn.com/abstract=3302159,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"01-cpp-low-latency-design-patterns.pdf",01-cpp-low-latency-design-patterns.pdf,low-latency-systems,https://arxiv.org/pdf/2309.04259,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"02-cointossx-matching-engine.pdf",02-cointossx-matching-engine.pdf,low-latency-systems,https://arxiv.org/pdf/2102.10925,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"03-herd-low-latency-message-system.pdf",03-herd-low-latency-message-system.pdf,low-latency-systems,https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-kalia.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"04-farm-fast-remote-memory.pdf",04-farm-fast-remote-memory.pdf,low-latency-systems,https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-dragojevic.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"05-ix-dataplane-os.pdf",05-ix-dataplane-os.pdf,low-latency-systems,https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-belay.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"06-zygos-tail-latency.pdf",06-zygos-tail-latency.pdf,low-latency-systems,https://www.usenix.org/system/files/conference/nsdi17/nsdi17-ousterhout.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"07-tail-at-scale.pdf",07-tail-at-scale.pdf,low-latency-systems,https://research.google/pubs/archive/ dupe,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"08-fast-rdma-transactions.pdf",08-fast-rdma-transactions.pdf,low-latency-systems,https://www.usenix.org/system/files/atc25-lu.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"09-p4-low-latency-parsers.pdf",09-p4-low-latency-parsers.pdf,low-latency-systems,https://arxiv.org/pdf/1711.06613,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"10-chubby-lock-service.pdf",10-chubby-lock-service.pdf,low-latency-systems,https://www.usenix.org/legacy/event/osdi06/tech/full_papers/burrows/burrows_html/,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"11-paxos-made-simple.pdf",11-paxos-made-simple.pdf,low-latency-systems,https://lamport.azurewebsites.net/pubs/paxos-simple.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
+"12-raft.pdf",12-raft.pdf,low-latency-systems,https://raft.github.io/raft.pdf,failed: Se ha terminado la conexión: Error inesperado de recepción.
